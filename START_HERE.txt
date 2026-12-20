@@ -1,0 +1,55 @@
+VRU-GUARD 1.1    /    WINDOWS QUICK START
+
+1. Save your current work. Click JSON in the old dashboard before closing it.
+   Keep the original video. The JSON stores results and notes, without video.
+   Extract this entire ZIP to a NEW folder. Keep your existing version.
+
+2. Choose how to open the dashboard.
+
+   Already running VRU-Guard on Windows
+   Double-click use_existing_setup.bat. Select the OLD VRU-Guard folder
+   containing your working run_windows.bat, app.py and .venv. This uses its
+   installed Python packages without changing the old app. You can also drag
+   your old project folder onto use_existing_setup.bat.
+
+   First installation or missing .venv
+   Install 64-bit Python 3.11 or 3.12 from https://www.python.org/downloads/windows/
+   with the Python launcher and PATH enabled. Double-click run_windows.bat.
+   Stay online for the first installation, including CPU PyTorch.
+
+   Leave the terminal open. Your browser should open http://127.0.0.1:8502
+   Stop the server with Ctrl+C. Run one video at a time.
+
+3. Already have results
+   Click Open JSON at the top. Choose your original VRU-Guard JSON.
+   For an audit without matching tracking data, click Attach original clip.
+   The exact video file must match. Use H.264 MP4 for browser playback.
+   Attachments show the unmarked original. Run the clip again if you need
+   fresh tracking overlays. JSON files from other applications cannot be used.
+
+4. New audit
+   Browse files, enter the site and choose the camera and setting, then
+   Run audit. The default is the first 20 seconds. Opening the app alone shows
+   an earlier Hyderabad sample. Wait for Processed locally for a fresh result.
+
+5. Review, Insights and Report
+   Select an event and click Replay. Check the original and tracked views.
+   Choose Confirm, Reject or Uncertain. Enter a reason. Use the camera button
+   to save a PNG frame. Log observation can record a missed event or a failure.
+   Insights shows detection counts and event times. Use Report to add the
+   reviewer and proposed site inspection. Never enter boxes as passages.
+
+6. Keep your evidence
+   Export JSON before rerunning, returning to the sample, refreshing or closing.
+   Export CSV for a spreadsheet, PDF for a municipal report and HTML for a
+   self-contained replay with decisions when tracking data is available.
+   If a download is blocked, use Save again or View PDF. Share footage only
+   with authorised reviewers. Blur identifying details before public use.
+
+No-install option
+Open examples\sample_audit.html in Chrome or Edge. It can open an old JSON,
+review saved results and export reports. Use the Python app for new detection.
+
+VRU-Guard screens for possible conflicts involving people and motorcycles.
+It cannot confirm crashes, measure physical collision times or certify a site.
+Show an honest failure case in your demo. Use only your real results.

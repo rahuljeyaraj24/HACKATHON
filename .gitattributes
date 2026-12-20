@@ -1,0 +1,5 @@
+* text=auto
+*.yaml text eol=lf
+*.bat text eol=crlf
+*.pt binary
+*.mp4 binary

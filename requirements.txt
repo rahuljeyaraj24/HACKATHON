@@ -1,0 +1,14 @@
+# Install the CPU torch/torchvision wheels first (see README or run_windows.bat).
+torch==2.8.0
+torchvision==0.23.0
+ultralytics==8.3.228
+opencv-python==4.12.0.88
+numpy==2.2.6
+streamlit==1.51.0
+lap==0.5.12
+imageio-ffmpeg==0.6.0
+pandas==2.3.3
+scipy==1.15.3
+matplotlib==3.10.7
+polars==1.35.2
+pillow==11.3.0
